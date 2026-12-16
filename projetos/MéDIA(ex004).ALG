@@ -1,4 +1,6 @@
 algoritmo "média"
+// Disciplina   : [Linguagem e Lógica de Programação] 
+// Professor   : Antonio Carlos Nicolodi 
 var
    N1, N2: inteiro
    M: real
