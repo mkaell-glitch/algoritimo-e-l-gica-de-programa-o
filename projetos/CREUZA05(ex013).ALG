@@ -1,10 +1,13 @@
-algoritmo "creuza05"
+algoritmo "par_ou_impar?"
 var
-    porcento, valor, total: real
+   num , par: inteiro
 inicio
-      escreva("quanto quer pegar emprestado?")
-      leia(valor)
-      porcento <- (valor * 20) / 100
-      total <- porcento + valor
-      escreva("a porcentagem de emprestimos é de: " , total:5:2 , "R$!")
+      escreva("digite um numero: ")
+      leia(num)
+      par <- (num % 2)
+      se (num = par) entao
+         escreva("esse numero é par.")
+      senao
+           escreva("o numero é impar.")
+      fimse
 fimalgoritmo
